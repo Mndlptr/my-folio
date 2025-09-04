@@ -1,0 +1,45 @@
+---
+
+import WebDeveloperIcon from "../assets/skill/WebDeveloper.svg"
+import NetworkEngineerIcon from "../assets/skill/NetworkEngineer.svg"
+import GameDeveloperIcon from "../assets/skill/GameDeveloper.svg"
+import CustomerServiceIcon from "../assets/skill/CustomerService.svg"
+import TechnicalWriterIcon from "../assets/skill/TechnicalWriter.svg"
+import ExcelIcon from "../assets/skill/Excel.svg"
+
+import Item from "../components/skill/Item.astro"
+---
+
+<section id="skillset">
+    <div class="mx-auto container">
+        <h2 class="text-white text-3xl font-extrabold mb-4">My Skillset</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-y-20 gap-x-4 lg:gap-x-40">
+
+            <Item
+                title="Web Developer"
+                icon={WebDeveloperIcon.src}
+            >
+                I am a seasoned full-stack web developer with over ten years of experience, specializing in modern web technologies. My skill set includes Next.js, Astro, React, TypeScript, Tailwind CSS, PHP, Laravel, Python, and Django. I am passionate about building high-performance, scalable web applications with clean and manageable code.
+            </Item>
+            <Item
+                title="Microsoft"
+                icon={ExcelIcon.src}
+            >
+               I am highly proficient in Microsoft Excel, utilizing it as a versatile tool for data management, analysis, and visualization. My expertise includes advanced formulas, conditional formatting, PivotTables, Power Query, and chart creation to transform raw data into clear, actionable insights. I also automate workflows using Excel Macros and VBA, enabling efficient data processing and reducing manual work. With a keen eye for detail, I design well-structured spreadsheets and interactive dashboards that support decision-making processes. My ability to integrate Excel with external data sources and web-based applications ensures seamless collaboration and enhances productivity across projects..
+            </Item>
+
+            <Item
+                title="Customer Service"
+                icon={CustomerServiceIcon.src}
+            >
+                With experience as a technical support engineer, I have provided expert assistance to customers through phone, ticketing systems, and live chat. I excel in troubleshooting, resolving technical issues efficiently, and delivering clear, professional communication to ensure customer satisfaction. 
+            </Item>
+            <Item
+                title="Technical Writer"
+                icon={TechnicalWriterIcon.src}
+            >
+                With over a decade of experience in technical writing, I have authored comprehensive guides and knowledge base articles for both corporate environments and personal projects. My expertise spans a wide range of topics, including gaming, modding, networking, and programming. I excel at breaking down complex concepts into clear, accessible documentation. You can find examples of my publicly available guides at the bottom of this portfolio.
+            </Item>
+        </div>
+    </div>
+</section>

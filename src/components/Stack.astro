@@ -1,0 +1,87 @@
+---
+import CodeIcon from "../assets/stack/Code.svg"
+import ReactIcon from "../assets/stack/React.svg"
+import CssIcon from "../assets/stack/Css.svg"
+import DockerIcon from "../assets/stack/Docker.svg"
+import GoIcon from "../assets/stack/Go.svg"
+import HtmlIcon from "../assets/stack/Html.svg"
+import KubernetesIcon from "../assets/stack/Kubernetes.svg"
+import LinuxIcon from "../assets/stack/Linux.svg"
+import PythonIcon from "../assets/stack/Python.svg"
+import RustIcon from "../assets/stack/Rust.svg"
+import JsIcon from "../assets/stack/Js.svg"
+import CSharpIcon from "../assets/stack/Csharp.svg"
+import JavaIcon from "../assets/stack/Java.svg"
+import MysqlIcon from "../assets/stack/Mysql.svg"
+import PostgresqlIcon from "../assets/stack/Postgresql.svg"
+import WindowsIcon from "../assets/stack/Windows.svg"
+import MongoDbIcon from "../assets/stack/MongoDb.svg"
+import DjangoIcon from "../assets/stack/Django.svg"
+import ExcelIcon from "../assets/skill/Excel.svg"
+import GatsbyIcon from "../assets/skill/Gatsby.svg"
+
+import StackWheel from "./react/Wheel"
+
+const wheelItems = [
+            {
+        title: "Gatsby",
+        icon: GatsbyIcon.src,
+        expLevel: 8
+    },
+        {
+        title: "MC Excel",
+        icon: ExcelIcon.src,
+        expLevel: 7
+    },
+    {
+        title: "JS/TS",
+        icon: JsIcon.src,
+        expLevel: 8
+    },
+    {
+        title: "React",
+        icon: ReactIcon.src,
+        expLevel: 4
+    },
+    {
+        title: "CSS",
+        icon: CssIcon.src,
+        expLevel: 7
+    },
+    {
+        title: "HTML",
+        icon: HtmlIcon.src,
+        expLevel: 10
+    },
+
+
+
+    {
+        title: "Java",
+        icon: JavaIcon.src,
+        expLevel: 4
+    },
+
+    {
+        title: "MySQL",
+        icon: MysqlIcon.src,
+        expLevel: 9
+    },
+
+    {
+        title: "Windows",
+        icon: WindowsIcon.src,
+        expLevel: 9
+    },
+
+].sort((a, b) => b.expLevel - a.expLevel)
+---
+
+<section id="stack">
+    <div class="container mx-auto h-full">
+        <h2 class="text-white text-3xl font-extrabold mb-4">My Stack</h2>
+        <div class="flex justify-center items-center sm:intersect:animate-scale-in-slow intersect-once my-20">
+            <StackWheel client:load items={wheelItems} radius={250.0} />
+        </div>
+    </div>
+</section>

@@ -1,0 +1,33 @@
+---
+import "../styles/global.css"
+import fotodiri from "../assets/skill/fotodiri.jpg";
+import "@fontsource/poppins/700.css"
+
+const GA = import.meta.env.PUBLIC_GOOGLE_ANALYTICS_ID
+---
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+  <meta name="generator" content={Astro.generator} />
+  <title>Satrio Mandala Portfolio</title>
+  <meta name="description" content="Satrio Mandala's portfolio. A web developer with a diverse range of work.." />
+  {GA && (
+    <>
+      <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA}`}></script>
+      <script define:vars={{ GA }}>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', GA);
+      </script>
+    </>
+  )}
+</head>
+
+<body>
+  <slot />
+
+ 
+</body>

@@ -1,0 +1,55 @@
+---
+import GithubIcon from "../assets/welcome/Github.svg"
+import LinkedinIcon from "../assets/welcome/Linkedin.svg"
+import igIcon from "../assets/skill/Instagram.svg"
+import waIcon from "../assets/skill/wa.svg"
+
+
+import Link from "../components/welcome/Link.astro"
+
+import WelcomeTitle from "./react/Title"
+import Flair from "./helper/Flair.astro"
+
+import EmailButton from "../components/react/EmailButton"
+
+const email64 = import.meta.env.PUBLIC_EMAIL_ENCODE
+---
+
+<section id="welcome" class="flex items-center justify-center min-h-screen">
+    <div>
+        <div class="flex flex-col gap-10">
+            <div class="flex flex-col gap-1">
+                <WelcomeTitle client:load />
+                <h2 class="text-blue-300 text-center font-bold text-xl intersect:animate-scale-in-fast intersect-once">Web Development</h2>
+                <h3 class="text-gray-100 text-center text-sm italic intersect:animate-scale-in-slow intersect-once">with various works.</h3>
+            </div>
+            <div class="flex gap-6 justify-center">
+                <Link href="https://github.com/satriomandala1" newTab={true}>
+                    <img
+                        src={GithubIcon.src}
+                        class="w-10 h-10"
+                    />
+                </Link>
+                <Link href="https://wa.me/6285893236193" newTab={true}>
+                    <img
+                        src={waIcon.src}
+                        class="w-10 h-10"
+                    />
+                </Link>
+                <Link href="https://instagram.com/mandla_15/" newTab={true}>
+                    <img
+                        src={igIcon.src}
+                        class="w-10 h-10"
+                    />
+                </Link>
+            </div>
+            {email64 && (
+                <div class="flex justify-center intersect:motion-preset-expand intersect-once">
+                    <EmailButton client:load email64={email64}>
+                        <Flair className="bg-btn-primary hover:bg-btn-primary-hover duration-100">Email Me!</Flair>
+                    </EmailButton>
+                </div>
+            )}
+        </div>
+    </div>
+</section>
